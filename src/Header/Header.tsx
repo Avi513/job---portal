@@ -14,7 +14,7 @@ const Header =() => {
             
             <div className ="flex items-center gap-2">
                 <div>Avi Kaushik</div>
-            <Avatar src="public/avatar-8.png" alt="it's me" />
+            <Avatar src="avatar-8.png" alt="it's me" />
             </div>
             <div className= "bg-mine-shaft-900 p-2 rounded-full">
             <IconSettings stroke={1.5}/>

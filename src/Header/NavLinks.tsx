@@ -6,10 +6,13 @@ const NavLinks = () => {
         {name:"Upload Job" , url:"uplaod-job"},
         {name:"About Us" , url:"about-us"},
     ]
-    const loaction =useLocation();
-    return <div className ="flex gap-5 text-mine-shaft-300 h-full items-center">
+    const location =useLocation();
+    return <div 
+    className ="flex gap-5 text-mine-shaft-300 h-full items-center">
         {
-        Links.map((link, index) =><div className= {`${location.pathname== "/"+link.url?"border-bright-sun-400 text-bright-sun-400":"border-transparent"} 
+        Links.map((link, index) =><div 
+        key={index}
+        className= {`${location.pathname== "/"+link.url?"border-bright-sun-400 text-bright-sun-400":"border-transparent"} 
         border-t-[3px] h-full flex items-center`} ><Link key={index} to={link.url} >{link.name}</Link>
         </div>)
         }
