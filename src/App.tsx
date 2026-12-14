@@ -2,6 +2,7 @@ import React from 'react';
 //import logo from './logo.svg';
 import { MantineProvider , createTheme} from '@mantine/core';
 import '@mantine/core/styles.css';
+import '@mantine/carousel/styles.css';
 import HomePage from './Pages/HomePage';
 //import './index.css';
 import {BrowserRouter, Routes ,Route} from 'react-router-dom';
